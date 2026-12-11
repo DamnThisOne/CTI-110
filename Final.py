@@ -17,7 +17,7 @@ border = turtle.Turtle()
 border.color("black")
 border.pensize(9)
 
-border.speed(300)
+border.speed(800)
 border.penup()
 border.goto(-280, 280)
 border.pendown()
@@ -34,34 +34,58 @@ border.left(90)
 border.forward(200)
 border.left(90)
 border.forward(30)
-border.backward(60)
+border.backward(70)
 border.right(90)
 border.forward(100)
 border.right(90)
 border.forward(50)
-border.backward(50)
-border.left(90)
-border.backward(100)
+border.penup()
+border.forward(70)
+border.pendown()
+border.forward(100)
 border.right(90)
-
+border.forward(30)
+border.backward(60)
+border.forward(120)
+border.backward(30)
+border.right(90)
+border.forward(100)
+border.penup()
+border.forward(70)
+border.pendown()
+border.left(90)
+border.forward(90)
+border.right(90)
+border.forward(40)
+border.left(90)
+border.forward(100)
+border.penup()
+border.forward(50)
+border.pendown()
+border.left(90)
+border.forward(210)
+border.left(90)
+border.forward(100)
+baba.left(90)
 
 
 
 
 def forward():
     baba.forward(20)
-    window.update()
+
+
 def left():
   baba.left(30)
   baba.forward(10)
-  window.update()
+
 def right():
   baba.right(30)
   baba.forward(10)
-  window.update()
+
 def backward():
-   baba.forward(-20)
-   window.update()
+  baba.forward(-20)
+
 
 
 window.onkey(forward, "Up")
